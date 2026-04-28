@@ -1,0 +1,79 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #B2BEBF;
+   background-image: url("@/assets/fundo.png"); /* caminho da imagem */
+  background-repeat: no-repeat;                /* evita repetição */
+  background-position: center;                 /* centraliza */
+  background-size: cover;                      /* faz a imagem preencher toda a área */
+  background-attachment: fixed;                /* mantém a imagem fixa ao rolar */
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  position: relative;
+}
+
+.menu {
+  background: linear-gradient(135deg, #0155C1 0%, #2DACFA 50%, #4ec7ff 100%);
+
+  width: 60px;
+  transition: width 0.3s;
+  overflow: hidden;
+  position: absolute;
+  height: 98vh;
+  border-radius: 12px;
+  margin-top: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.menu.aberto {
+  width: 300px;
+}
+
+.toggle {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 10px;
+  font-weight: bold;
+  color: #FFFFFF;
+  font-family: "Coiny", system-ui;
+}
+
+.menu-list li {
+  margin: 10px 0;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px; /* bordas arredondadas */
+  transition: all 0.3s ease; /* animação suave */
+}
+
+.menu-list li:hover {
+  background-color: #88888842;
+  color: #2DACFA;
+  border: 1px solid #7272720a;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  width: 85%;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
